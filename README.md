@@ -75,7 +75,6 @@ Automação em Python voltada a eliminar coletas e tratamentos manuais de planil
 - **Destaques:**
   - Extração, higienização e preparação automatizada com `Pandas`, `Selenium`, `Requests` e `OpenPyXL`.
   - Isolamento estrito de credenciais e parâmetros sensíveis via variáveis de ambiente (`.env.example`).
-  - Impacto operacional: [INSERIR MÉTRICA — EX.: REDUÇÃO DE X HORAS/SEMANA EM PREPARAÇÃO MANUAL].
 - [Acessar repositório](https://github.com/Cardasz/powerbi_etl)
 
 ### Operational Stability Analysis (`operational-stability-analysis`)
@@ -94,7 +93,7 @@ Repositório central com documentação modular por trilha, reunindo entregas t�
 
 - **Destaques:**
   - **Formação Power BI Analyst (7 projetos):** ETL em camadas no Power Query (`Staging`, `Dimensões`, `Fatos`), modelagem dimensional (*Star Schema* / Kimball), DAX, DBML e recursos avançados de *Analytics* (*Clusters*, *Outliers*, *Play Axis*, *Waterfall* e Sankey).
-  - **Agentes de IA e Detecção de Anomalias:** pipeline de detecção de fraudes em 284.807 transações (0,17% de fraudes) com atributos temporais causais, prevenção de *data leakage* via `ImbPipeline`, ajuste de limiar (`0.5` vs. `0.3`) e explicabilidade com **SHAP** ([INSERIR PR-AUC / RECALL]), além de especificação de agente de atendimento com guardrails de privacidade.
+  - **Agentes de IA e Detecção de Anomalias:** pipeline de detecção de fraudes em 284.807 transações (0,17% de fraudes) com atributos temporais causais, prevenção de *data leakage* via `ImbPipeline`, ajuste de limiar (`0.5` vs. `0.3`) e explicabilidade com **SHAP**, além de especificação de agente de atendimento com guardrails de privacidade.
   - **Machine Learning e Visão Computacional:** classificação de 23.422 imagens com **MobileNetV2** (*Transfer Learning* + *Fine-Tuning*) atingindo **98,81% de acurácia** em teste, e redução de dimensionalidade de imagens implementada em Python puro (sem dependências externas).
   - **Excel, IA e Dashboards Web:** painel interativo *Porsche Sales Intelligence* em arquivo único (`HTML/CSS/JS` + SVG nativo) com *cross-filtering* em 5 dimensões e *data masking*, publicado no GitHub Pages.
 - [Acessar repositório](https://github.com/Cardasz/dio-desafios)
